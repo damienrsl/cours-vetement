@@ -66,16 +66,29 @@
   },
   {
    "id": "veste",
-   "titre": "Veste Lab",
-   "phrase": "Reconnaître les familles de vestes, leurs détails et leurs matières, sur de vraies photos.",
+   "titre": "Une veste se lit en cinq secondes",
+   "phrase": "Bomber, Harrington, M-65, caban, trench, coque Gore-Tex : d'où vient chaque veste, quels détails la définissent, sa matière, son prix et comment la distinguer d'une copie.",
    "familles": [
     "vestes"
    ],
    "format": "Lab",
-   "duree": 15,
-   "url": "https://claude.ai/artifact/1zwiEEhx5iD4A8EzbF667T",
+   "duree": 40,
+   "url": "https://damienrsl.github.io/cours-veste/",
    "img": "img/veste.jpg",
-   "date": "2026-10-18"
+   "date": "2026-11-30",
+   "ancien": "https://claude.ai/artifact/1zwiEEhx5iD4A8EzbF667T",
+   "mots_cles": [
+    "veste",
+    "bomber",
+    "harrington",
+    "m-65",
+    "caban",
+    "trench",
+    "gore-tex",
+    "parka",
+    "barbour",
+    "carhartt"
+   ]
   },
   {
    "id": "doudounes",
