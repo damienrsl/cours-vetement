@@ -15,6 +15,10 @@
    "nom": "Marques"
   },
   {
+   "id": "tendances",
+   "nom": "Histoire et tendances"
+  },
+  {
    "id": "matieres",
    "nom": "Matières et fabrication"
   },
@@ -321,6 +325,39 @@
     "métamérisme",
     "Pantone"
    ]
+  },
+  {
+   "id": "mode-2000-2026",
+   "titre": "Tout revient, jamais pareil",
+   "phrase": "25 ans de mode de rue, de 2000 à fin 2026 : ce qu'on a jeté, ce qui est revenu, et les 8 mouvements qui arrivent.",
+   "familles": [
+    "tendances",
+    "style"
+   ],
+   "format": "Cours",
+   "duree": 25,
+   "url": "https://damienrsl.github.io/mode-2000-2026/",
+   "img": "img/mode.jpg",
+   "date": "2026-11-29",
+   "mots_cles": [
+    "tendance",
+    "tendances",
+    "mode",
+    "streetwear",
+    "Y2K",
+    "skinny",
+    "fast fashion",
+    "Supreme",
+    "quiet luxury",
+    "gorpcore",
+    "Samba",
+    "Vinted",
+    "Lyst",
+    "années 2000",
+    "2026",
+    "Tecktonik",
+    "Crocs"
+   ]
   }
  ],
  "credits": [
@@ -330,6 +367,7 @@
   "Pulls : Menswear Market, CC BY 2.0",
   "Arc'teryx : Megaurab09, CC BY-SA 4.0",
   "Mocassins : Wikipedia-ce, CC0",
-  "Couleurs : Jason Hollinger, CC BY 2.0"
+  "Couleurs : Jason Hollinger, CC BY 2.0",
+  "Mode 2000-2026 : AKX_, CC BY 2.0"
  ]
 }
