@@ -1,0 +1,299 @@
+{
+ "titre": "Le vestiaire, expliqué",
+ "chapo": "Tous tes cours sur le vêtement au même endroit : d'où vient chaque pièce, comment elle est faite, qui la fabrique et ce qu'elle vaut vraiment.",
+ "familles": [
+  {
+   "id": "chaussures",
+   "nom": "Chaussures"
+  },
+  {
+   "id": "vestes",
+   "nom": "Vestes et outdoor"
+  },
+  {
+   "id": "marques",
+   "nom": "Marques"
+  },
+  {
+   "id": "matieres",
+   "nom": "Matières et fabrication"
+  },
+  {
+   "id": "hiver",
+   "nom": "Garde-robe d'hiver"
+  },
+  {
+   "id": "achat",
+   "nom": "Guides d'achat"
+  }
+ ],
+ "cours": [
+  {
+   "id": "veste",
+   "titre": "Veste Lab",
+   "phrase": "Reconnaître les familles de vestes, leurs détails et leurs matières, sur de vraies photos.",
+   "familles": [
+    "vestes"
+   ],
+   "format": "Lab",
+   "duree": 15,
+   "url": "https://claude.ai/artifact/1zwiEEhx5iD4A8EzbF667T",
+   "img": "img/veste.jpg",
+   "date": "2026-10-18"
+  },
+  {
+   "id": "doudounes",
+   "titre": "Doudounes, l'essentiel",
+   "phrase": "Pourquoi une doudoune coûte 50 € et une autre 500 € : 5 idées et un jeu.",
+   "familles": [
+    "vestes",
+    "hiver"
+   ],
+   "format": "Lab",
+   "duree": 5,
+   "url": "https://claude.ai/artifact/8bW2bNZ2s8k5MCJz2W3te8",
+   "img": "img/doudounes.jpg",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "duvet",
+   "titre": "Duvet ou laine de chèvre",
+   "phrase": "Duvet contre laine de chèvre : ce qui tient chaud, ce qui pèse, ce que ça coûte.",
+   "familles": [
+    "vestes",
+    "matieres"
+   ],
+   "format": "Lab",
+   "duree": 5,
+   "url": "https://claude.ai/artifact/KKH1XKNNvcbL9LqTTGs8Rh",
+   "img": "img/duvet.jpg",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "coton",
+   "titre": "Coton Lab",
+   "phrase": "Les cotons de A à Z : fibres, mailles, grammages, jusqu'à la fiche usine.",
+   "familles": [
+    "matieres"
+   ],
+   "format": "Lab",
+   "duree": 15,
+   "url": "https://claude.ai/artifact/YCoxr3JLjjm7hDZdsc1mM6",
+   "img": "img/coton.jpg",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "confection",
+   "titre": "Confection Lab",
+   "phrase": "90 techniques de confection en photo, pour briefer un designer et une usine.",
+   "familles": [
+    "matieres"
+   ],
+   "format": "Lab",
+   "duree": 15,
+   "url": "https://claude.ai/artifact/3B4Szs1QZjyv437iR2DBXC",
+   "img": "img/confection.jpg",
+   "date": "2026-10-16"
+  },
+  {
+   "id": "pulls",
+   "titre": "Le jeu des pulls d'hiver",
+   "phrase": "Reconnaître les mailles et les laines des pulls d'hiver en jouant.",
+   "familles": [
+    "matieres",
+    "hiver"
+   ],
+   "format": "Lab",
+   "duree": 5,
+   "url": "https://claude.ai/artifact/7PANBcKTe7LhaRa39H5nbt",
+   "img": "img/pulls.jpg",
+   "date": "2026-10-22"
+  },
+  {
+   "id": "heattech",
+   "titre": "Heattech, de Toray à Uniqlo",
+   "phrase": "Comment est né le Heattech, ses technologies, ses versions et ses prix.",
+   "familles": [
+    "matieres",
+    "marques",
+    "hiver"
+   ],
+   "format": "Dossier",
+   "duree": 15,
+   "url": "https://damienrsl.github.io/heattech/",
+   "date": "2026-11-13",
+   "mot": "Heattech"
+  },
+  {
+   "id": "garderobe",
+   "titre": "Garde-robe d'hiver, 31 cours",
+   "phrase": "Une pièce d'hiver par cours, avec les repères de prix et de style.",
+   "familles": [
+    "hiver"
+   ],
+   "format": "Cours",
+   "duree": 5,
+   "url": "https://claude.ai/artifact/7w8MUUa9vSae6HwcKUA3nV",
+   "img": "img/garderobe.jpg",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "cours-hiver",
+   "titre": "Série hiver, thème par thème",
+   "phrase": "Boots, gants, polaire, doudoune légère, casquette en laine : les faits sourcés de chaque pièce.",
+   "familles": [
+    "hiver"
+   ],
+   "format": "Dossier",
+   "duree": 30,
+   "url": "https://damienrsl.github.io/cours-hiver/",
+   "date": "2026-11-13",
+   "mot": "Série hiver"
+  },
+  {
+   "id": "carhartt",
+   "titre": "Carhartt WIP : quelle coupe ?",
+   "phrase": "Les coupes de pantalons Carhartt WIP décodées, pour choisir la bonne.",
+   "familles": [
+    "marques"
+   ],
+   "format": "Guide",
+   "duree": 5,
+   "url": "https://damienrsl.github.io/coupes-carhartt/",
+   "date": "2026-11-11",
+   "mot": "Carhartt WIP"
+  },
+  {
+   "id": "rotation",
+   "titre": "3 paires, toute l'année ?",
+   "phrase": "Un mocassin, une derby, une boots : le crash-test d'une rotation de chaussures classiques.",
+   "familles": [
+    "chaussures"
+   ],
+   "format": "Guide",
+   "duree": 5,
+   "url": "https://damienrsl.github.io/rotation-classique/",
+   "date": "2026-11-11",
+   "mot": "3 paires"
+  },
+  {
+   "id": "mocassins-hiver",
+   "titre": "Mocassins à semelle gomme",
+   "phrase": "32 paires pour l'hiver, de 30 à 300 €, classées du moins cher au plus cher.",
+   "familles": [
+    "chaussures",
+    "achat"
+   ],
+   "format": "Sélection",
+   "duree": 5,
+   "url": "https://damienrsl.github.io/mocassins-hiver/",
+   "date": "2026-11-10",
+   "mot": "Gomme"
+  },
+  {
+   "id": "guide-achat",
+   "titre": "Est-ce que ça vaut ton argent ?",
+   "phrase": "Les 6 leviers pour juger une pièce comme un acheteur : coût par port, revente, matière.",
+   "familles": [
+    "achat"
+   ],
+   "format": "Guide",
+   "duree": 5,
+   "url": "https://damienrsl.github.io/guide-achat/",
+   "date": "2026-11-10",
+   "mot": "Le vrai prix"
+  },
+  {
+   "id": "bf-top10",
+   "titre": "Black Friday, les 10 boutiques",
+   "phrase": "Les boutiques où la remise est vraie, avec les 7 critères et les pièges.",
+   "familles": [
+    "achat"
+   ],
+   "format": "Guide",
+   "duree": 10,
+   "url": "https://damienrsl.github.io/bf-top10/",
+   "date": "2026-11-27",
+   "mot": "Black Friday"
+  },
+  {
+   "id": "bf-revendeurs",
+   "titre": "Les revendeurs à connaître",
+   "phrase": "Les revendeurs européens : leur pays, leur histoire, ce qu'ils vendent.",
+   "familles": [
+    "achat",
+    "marques"
+   ],
+   "format": "Guide",
+   "duree": 10,
+   "url": "https://damienrsl.github.io/bf-revendeurs/",
+   "date": "2026-11-27",
+   "mot": "Revendeurs"
+  },
+  {
+   "id": "arcteryx",
+   "titre": "Arc'teryx, l'oiseau qui vaut de l'or",
+   "phrase": "Gore-Tex, gamme, propriétaires, prix France contre Japon, revente, contrefaçons : toute la marque en 177 cartes.",
+   "familles": [
+    "vestes",
+    "marques"
+   ],
+   "format": "Stories",
+   "duree": 35,
+   "url": "https://damienrsl.github.io/cours-arcteryx/",
+   "img": "img/arcteryx.jpg",
+   "date": "2026-11-29",
+   "mots_cles": [
+    "gorpcore",
+    "gore-tex",
+    "beta ar",
+    "alpha sv",
+    "atom",
+    "anta",
+    "amer sports",
+    "japon",
+    "détaxe"
+   ],
+   "une": true
+  },
+  {
+   "id": "mocassins",
+   "titre": "Le mocassin, 1 500 ans sans lacets",
+   "phrase": "Des Amérindiens à Aurland, de Bass à Gucci et Weston : l'histoire, la fabrication, les marques et les prix de 40 à 1 500 €.",
+   "familles": [
+    "chaussures",
+    "marques"
+   ],
+   "format": "Récit",
+   "duree": 25,
+   "url": "https://damienrsl.github.io/cours-mocassins/",
+   "img": "img/mocassins.jpg",
+   "date": "2026-11-29",
+   "une": true,
+   "mots_cles": [
+    "loafer",
+    "penny",
+    "weejuns",
+    "bass",
+    "gucci",
+    "horsebit",
+    "tod's",
+    "weston",
+    "180",
+    "sebago",
+    "sperry",
+    "alden",
+    "japon",
+    "take ivy"
+   ]
+  }
+ ],
+ "credits": [
+  "Confection : Tadeáš Bednarz, CC BY-SA 4.0",
+  "Coton : TealPeacock, CC BY-SA 4.0",
+  "Doudounes : Matti Blume, CC BY-SA 4.0",
+  "Pulls : Menswear Market, CC BY 2.0",
+  "Arc'teryx : Megaurab09, CC BY-SA 4.0",
+  "Mocassins : Wikipedia-ce, CC0"
+ ]
+}
