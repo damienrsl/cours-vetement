@@ -25,6 +25,10 @@
   {
    "id": "achat",
    "nom": "Guides d'achat"
+  },
+  {
+   "id": "style",
+   "nom": "Style et couleur"
   }
  ],
  "cours": [
@@ -286,6 +290,37 @@
     "japon",
     "take ivy"
    ]
+  },
+  {
+   "id": "couleurs",
+   "titre": "La couleur, de la lumière à la tenue",
+   "phrase": "Pourquoi un marine devient noir la nuit, pourquoi un jean brut se délave, et comment composer une tenue avec les mots pour l'expliquer.",
+   "familles": [
+    "style",
+    "matieres"
+   ],
+   "format": "Cours",
+   "duree": 35,
+   "url": "https://damienrsl.github.io/cours-couleurs/",
+   "img": "img/couleurs.jpg",
+   "date": "2026-11-29",
+   "mots_cles": [
+    "couleur",
+    "couleurs",
+    "teinte",
+    "saturation",
+    "valeur",
+    "camaïeu",
+    "complémentaire",
+    "indigo",
+    "teinture",
+    "noir",
+    "marine",
+    "nuit",
+    "Purkinje",
+    "métamérisme",
+    "Pantone"
+   ]
   }
  ],
  "credits": [
@@ -294,6 +329,7 @@
   "Doudounes : Matti Blume, CC BY-SA 4.0",
   "Pulls : Menswear Market, CC BY 2.0",
   "Arc'teryx : Megaurab09, CC BY-SA 4.0",
-  "Mocassins : Wikipedia-ce, CC0"
+  "Mocassins : Wikipedia-ce, CC0",
+  "Couleurs : Jason Hollinger, CC BY 2.0"
  ]
 }
