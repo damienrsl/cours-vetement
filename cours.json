@@ -178,17 +178,31 @@
   },
   {
    "id": "pulls",
-   "titre": "Le jeu des pulls d'hiver",
-   "phrase": "Reconnaître les mailles et les laines des pulls d'hiver en jouant.",
+   "titre": "Un pull, ça se lit",
+   "phrase": "Mérinos, shetland, cachemire, mohair : lire la fibre, la maille et la jauge d'un pull d'hiver, ses défauts, son entretien et son vrai prix.",
    "familles": [
     "matieres",
     "hiver"
    ],
    "format": "Lab",
-   "duree": 5,
-   "url": "https://claude.ai/artifact/7PANBcKTe7LhaRa39H5nbt",
+   "duree": 50,
+   "url": "https://damienrsl.github.io/cours-pulls/",
    "img": "img/pulls.jpg",
-   "date": "2026-10-22"
+   "date": "2026-11-30",
+   "ancien": "https://claude.ai/artifact/7PANBcKTe7LhaRa39H5nbt",
+   "mots_cles": [
+    "pull",
+    "laine",
+    "merinos",
+    "cachemire",
+    "mohair",
+    "shetland",
+    "jauge",
+    "mailles",
+    "boulochage",
+    "fair isle",
+    "aran"
+   ]
   },
   {
    "id": "heattech",
