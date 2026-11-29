@@ -104,7 +104,6 @@
    "url": "https://damienrsl.github.io/cours-doudounes/",
    "img": "img/doudounes.jpg",
    "date": "2026-11-30",
-   "ancien": "https://claude.ai/artifact/8bW2bNZ2s8k5MCJz2W3te8",
    "mots_cles": [
     "doudoune",
     "duvet",
@@ -118,21 +117,11 @@
     "moncler",
     "canada goose",
     "uniqlo"
-   ]
-  },
-  {
-   "id": "duvet",
-   "titre": "Duvet ou laine de chèvre",
-   "phrase": "Duvet contre laine de chèvre : ce qui tient chaud, ce qui pèse, ce que ça coûte.",
-   "familles": [
-    "vestes",
-    "matieres"
    ],
-   "format": "Lab",
-   "duree": 5,
-   "url": "https://claude.ai/artifact/KKH1XKNNvcbL9LqTTGs8Rh",
-   "img": "img/duvet.jpg",
-   "date": "2026-10-20"
+   "anciens": [
+    "https://claude.ai/artifact/8bW2bNZ2s8k5MCJz2W3te8",
+    "https://claude.ai/artifact/KKH1XKNNvcbL9LqTTGs8Rh"
+   ]
   },
   {
    "id": "coton",
