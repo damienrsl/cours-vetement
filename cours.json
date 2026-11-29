@@ -221,16 +221,30 @@
   },
   {
    "id": "garderobe",
-   "titre": "Garde-robe d'hiver, 31 cours",
-   "phrase": "Une pièce d'hiver par cours, avec les repères de prix et de style.",
+   "titre": "L'hiver se gagne en trois couches",
+   "phrase": "Sous-couche, couche chaude, coupe-vent : comment composer une garde-robe d'hiver, pièce par pièce, avec les 31 pièces, les prix neuf et occasion.",
    "familles": [
-    "hiver"
+    "hiver",
+    "achat"
    ],
    "format": "Cours",
-   "duree": 5,
-   "url": "https://claude.ai/artifact/7w8MUUa9vSae6HwcKUA3nV",
+   "duree": 55,
+   "url": "https://damienrsl.github.io/cours-garderobe/",
    "img": "img/garderobe.jpg",
-   "date": "2026-10-28"
+   "date": "2026-11-30",
+   "ancien": "https://claude.ai/artifact/7w8MUUa9vSae6HwcKUA3nV",
+   "mots_cles": [
+    "garde-robe",
+    "hiver",
+    "couches",
+    "sous-couche",
+    "polaire",
+    "bottes",
+    "gants",
+    "bonnet",
+    "tenues",
+    "budget"
+   ]
   },
   {
    "id": "cours-hiver",
