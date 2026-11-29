@@ -37,6 +37,34 @@
  ],
  "cours": [
   {
+   "id": "hoodies",
+   "titre": "Le hoodie à contre-fil",
+   "phrase": "Pourquoi le Reverse Weave de Champion est coupé à 90° (et si c'est lui qui le rend épais), puis comment Champion est passé de la Dream Team à une marque de licences.",
+   "familles": [
+    "matieres",
+    "marques"
+   ],
+   "format": "Cours",
+   "duree": 40,
+   "url": "https://damienrsl.github.io/cours-hoodies/",
+   "img": "img/hoodies.jpg",
+   "date": "2026-11-30",
+   "une": true,
+   "mots_cles": [
+    "hoodie",
+    "crewneck",
+    "sweat",
+    "champion",
+    "reverse weave",
+    "tricot",
+    "maille",
+    "molleton",
+    "grammage",
+    "loopwheel",
+    "french terry"
+   ]
+  },
+  {
    "id": "veste",
    "titre": "Veste Lab",
    "phrase": "Reconnaître les familles de vestes, leurs détails et leurs matières, sur de vraies photos.",
