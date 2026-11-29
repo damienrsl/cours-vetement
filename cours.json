@@ -145,16 +145,31 @@
   },
   {
    "id": "confection",
-   "titre": "Confection Lab",
-   "phrase": "90 techniques de confection en photo, pour briefer un designer et une usine.",
+   "titre": "Lis ton vêtement",
+   "phrase": "Retourne-le. Surjet, point d'arrêt, YKK, discharge : les mots pour briefer une usine et reconnaître un vêtement bien fait.",
    "familles": [
     "matieres"
    ],
    "format": "Lab",
-   "duree": 15,
-   "url": "https://claude.ai/artifact/3B4Szs1QZjyv437iR2DBXC",
+   "duree": 45,
+   "url": "https://damienrsl.github.io/cours-confection/",
    "img": "img/confection.jpg",
-   "date": "2026-10-16"
+   "date": "2026-11-30",
+   "ancien": "https://claude.ai/artifact/3B4Szs1QZjyv437iR2DBXC",
+   "mots_cles": [
+    "confection",
+    "coutures",
+    "surjet",
+    "zip",
+    "ykk",
+    "broderie",
+    "serigraphie",
+    "dtf",
+    "tech pack",
+    "usine",
+    "defauts",
+    "hoodie"
+   ]
   },
   {
    "id": "pulls",
