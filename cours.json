@@ -292,17 +292,31 @@
   },
   {
    "id": "carhartt",
-   "titre": "Carhartt WIP : quelle coupe ?",
-   "phrase": "Les coupes de pantalons Carhartt WIP décodées, pour choisir la bonne.",
+   "titre": "Carhartt, Carhartt WIP : même logo, deux marques",
+   "phrase": "Detroit contre Weil am Rhein : ce qui change entre Carhartt et Carhartt WIP, les toiles, les coupes de pantalons, les vestes, les faux et les prix en France et au Japon.",
    "familles": [
     "marques",
     "pieces"
    ],
    "format": "Guide",
-   "duree": 5,
-   "url": "https://damienrsl.github.io/coupes-carhartt/",
-   "date": "2026-11-11",
-   "mot": "Carhartt WIP"
+   "duree": 55,
+   "url": "https://damienrsl.github.io/cours-carhartt/",
+   "date": "2026-11-30",
+   "mot": "Carhartt WIP",
+   "ancien": "https://damienrsl.github.io/coupes-carhartt/",
+   "mots_cles": [
+    "carhartt",
+    "wip",
+    "double knee",
+    "single knee",
+    "cargo",
+    "detroit jacket",
+    "dearborn",
+    "faux",
+    "japon",
+    "coupes"
+   ],
+   "img": "img/carhartt.jpg"
   },
   {
    "id": "rotation",
