@@ -423,27 +423,30 @@
   {
    "id": "arcteryx",
    "titre": "Arc'teryx, l'oiseau qui vaut de l'or",
-   "phrase": "Gore-Tex, gamme, propriétaires, prix France contre Japon, revente, contrefaçons : toute la marque en 177 cartes.",
+   "phrase": "De Rock Solid à Amer Sports : l'histoire, Gore-Tex et construction, les modèles, les prix France contre Japon, les faux, la seconde main et la polémique du Tibet, sources à l'appui.",
    "familles": [
     "marques",
     "pieces"
    ],
    "format": "Stories",
-   "duree": 35,
-   "url": "https://damienrsl.github.io/cours-arcteryx/",
+   "duree": 50,
+   "url": "https://damienrsl.github.io/cours-arcteryx-2/",
    "img": "img/arcteryx.jpg",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "mots_cles": [
-    "gorpcore",
-    "gore-tex",
+    "arcteryx",
+    "arc'teryx",
     "beta ar",
     "alpha sv",
-    "atom",
-    "anta",
+    "gore-tex",
     "amer sports",
     "japon",
-    "détaxe"
-   ]
+    "vinted",
+    "faux",
+    "veilance",
+    "tibet"
+   ],
+   "ancien": "https://damienrsl.github.io/cours-arcteryx/"
   },
   {
    "id": "mocassins",
