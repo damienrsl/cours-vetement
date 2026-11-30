@@ -503,34 +503,30 @@
   {
    "id": "mode-2000-2026",
    "titre": "Tout revient, jamais pareil",
-   "phrase": "25 ans de mode de rue, de 2000 à fin 2026 : ce qu'on a jeté, ce qui est revenu, et les 8 mouvements qui arrivent.",
+   "phrase": "Y2K, skinny, hype, gorpcore, quiet luxury : comment les tendances reviennent, pourquoi jamais à l'identique, avec les chiffres vérifiés et ceux qu'on a corrigés.",
    "familles": [
     "style"
    ],
    "format": "Cours",
-   "duree": 25,
-   "url": "https://damienrsl.github.io/mode-2000-2026/",
-   "img": "img/mode.jpg",
-   "date": "2026-11-29",
+   "duree": 40,
+   "url": "https://damienrsl.github.io/cours-mode-2/",
+   "img": "img/mode-2000-2026.jpg",
+   "date": "2026-11-30",
    "mots_cles": [
-    "tendance",
-    "tendances",
     "mode",
-    "streetwear",
-    "Y2K",
+    "tendances",
+    "y2k",
     "skinny",
-    "fast fashion",
-    "Supreme",
-    "quiet luxury",
+    "baggy",
+    "hype",
     "gorpcore",
-    "Samba",
-    "Vinted",
-    "Lyst",
-    "années 2000",
-    "2026",
-    "Tecktonik",
-    "Crocs"
-   ]
+    "quiet luxury",
+    "athleisure",
+    "fast fashion",
+    "crocs",
+    "harajuku"
+   ],
+   "ancien": "https://damienrsl.github.io/mode-2000-2026/"
   }
  ],
  "credits": [
