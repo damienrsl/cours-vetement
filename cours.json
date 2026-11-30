@@ -263,16 +263,32 @@
   },
   {
    "id": "cours-hiver",
-   "titre": "Série hiver, thème par thème",
-   "phrase": "Boots, gants, polaire, doudoune légère, casquette en laine : les faits sourcés de chaque pièce.",
+   "titre": "Pourquoi tu as froid",
+   "phrase": "Couches, polaire, duvet, toile, cuir, bottes, gants, bonnets : les 10 thèmes de la série hiver, démontés avec les faits sourcés, les pièges et les tests.",
    "familles": [
     "hiver"
    ],
    "format": "Dossier",
-   "duree": 30,
-   "url": "https://damienrsl.github.io/cours-hiver/",
-   "date": "2026-11-13",
-   "mot": "Série hiver"
+   "duree": 55,
+   "url": "https://damienrsl.github.io/cours-serie-hiver/",
+   "date": "2026-11-30",
+   "mot": "Série hiver",
+   "ancien": "https://damienrsl.github.io/cours-hiver/",
+   "mots_cles": [
+    "hiver",
+    "froid",
+    "couches",
+    "polaire",
+    "duvet",
+    "toile",
+    "jean",
+    "cuir",
+    "bottes",
+    "gants",
+    "bonnet",
+    "en 511"
+   ],
+   "img": "img/cours-hiver.jpg"
   },
   {
    "id": "carhartt",
