@@ -206,18 +206,33 @@
   },
   {
    "id": "heattech",
-   "titre": "Heattech, de Toray à Uniqlo",
-   "phrase": "Comment est né le Heattech, ses technologies, ses versions et ses prix.",
+   "titre": "Heattech chauffe-t-il vraiment avec ta sueur ?",
+   "phrase": "Ce qu'est vraiment le Heattech : la chimie de Toray, les fibres, les versions, l'histoire avec Uniqlo, ce que prouvent (ou pas) les tests, les rivaux et les prix en € et en ¥.",
    "familles": [
     "matieres",
     "marques",
     "hiver"
    ],
    "format": "Dossier",
-   "duree": 15,
-   "url": "https://damienrsl.github.io/heattech/",
-   "date": "2026-11-13",
-   "mot": "Heattech"
+   "duree": 55,
+   "url": "https://damienrsl.github.io/cours-heattech/",
+   "date": "2026-11-30",
+   "mot": "Heattech",
+   "ancien": "https://damienrsl.github.io/heattech/",
+   "mots_cles": [
+    "heattech",
+    "uniqlo",
+    "toray",
+    "sueur",
+    "adsorption",
+    "extra warm",
+    "ultra warm",
+    "mérinos",
+    "sous-couche",
+    "damart",
+    "decathlon"
+   ],
+   "img": "img/heattech.jpg"
   },
   {
    "id": "garderobe",
