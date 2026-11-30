@@ -477,34 +477,30 @@
   },
   {
    "id": "couleurs",
-   "titre": "La couleur, de la lumière à la tenue",
-   "phrase": "Pourquoi un marine devient noir la nuit, pourquoi un jean brut se délave, et comment composer une tenue avec les mots pour l'expliquer.",
+   "titre": "Ton pull n'a pas de couleur",
+   "phrase": "Pourquoi un marine devient noir la nuit, pourquoi un jean se délave, pourquoi le camel et le kaki s'entendent : la couleur de la lumière à la penderie, avec les mots pour en parler.",
    "familles": [
     "style",
     "matieres"
    ],
    "format": "Cours",
-   "duree": 35,
-   "url": "https://damienrsl.github.io/cours-couleurs/",
+   "duree": 45,
+   "url": "https://damienrsl.github.io/cours-couleurs-2/",
    "img": "img/couleurs.jpg",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "mots_cles": [
     "couleur",
-    "couleurs",
-    "teinte",
-    "saturation",
-    "valeur",
-    "camaïeu",
-    "complémentaire",
+    "lumière",
     "indigo",
     "teinture",
-    "noir",
-    "marine",
-    "nuit",
-    "Purkinje",
+    "jean",
+    "valeur",
+    "saturation",
+    "daltonisme",
     "métamérisme",
-    "Pantone"
-   ]
+    "accords"
+   ],
+   "ancien": "https://damienrsl.github.io/cours-couleurs/"
   },
   {
    "id": "mode-2000-2026",
