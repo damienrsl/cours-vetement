@@ -365,16 +365,32 @@
   },
   {
    "id": "guide-achat",
-   "titre": "Est-ce que ça vaut ton argent ?",
-   "phrase": "Les 6 leviers pour juger une pièce comme un acheteur : coût par port, revente, matière.",
+   "titre": "Un prix, ça se démonte",
+   "phrase": "Combien coûte vraiment un vêtement, qui prend la marge, ce que valent les remises et le prix barré, et la méthode en 5 questions pour savoir si ça vaut ton argent.",
    "familles": [
     "achat"
    ],
    "format": "Guide",
-   "duree": 5,
-   "url": "https://damienrsl.github.io/guide-achat/",
-   "date": "2026-11-10",
-   "mot": "Le vrai prix"
+   "duree": 45,
+   "url": "https://damienrsl.github.io/cours-guide-achat/",
+   "date": "2026-11-30",
+   "mot": "Le vrai prix",
+   "ancien": "https://damienrsl.github.io/guide-achat/",
+   "mots_cles": [
+    "prix",
+    "marge",
+    "remise",
+    "prix barré",
+    "omnibus",
+    "cost per wear",
+    "revente",
+    "vinted",
+    "japon",
+    "détaxe",
+    "faux",
+    "droit"
+   ],
+   "img": "img/guide-achat.jpg"
   },
   {
    "id": "bf-top10",
