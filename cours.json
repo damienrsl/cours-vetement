@@ -448,32 +448,30 @@
   {
    "id": "mocassins",
    "titre": "Le mocassin, 1 500 ans sans lacets",
-   "phrase": "Des Amérindiens à Aurland, de Bass à Gucci et Weston : l'histoire, la fabrication, les marques et les prix de 40 à 1 500 €.",
+   "phrase": "De l'Amérique du Nord à Aurland, de Bass à Gucci : l'histoire, l'anatomie, les cuirs et semelles, le marché, la revente et le Japon, pour comprendre le mocassin.",
    "familles": [
     "pieces",
     "marques"
    ],
    "format": "Récit",
-   "duree": 25,
-   "url": "https://damienrsl.github.io/cours-mocassins/",
+   "duree": 45,
+   "url": "https://damienrsl.github.io/cours-mocassins-2/",
    "img": "img/mocassins.jpg",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "mots_cles": [
+    "mocassin",
     "loafer",
     "penny",
-    "weejuns",
-    "bass",
+    "tassel",
+    "bass weejun",
     "gucci",
     "horsebit",
-    "tod's",
-    "weston",
-    "180",
-    "sebago",
+    "aurland",
+    "goodyear",
     "sperry",
-    "alden",
-    "japon",
-    "take ivy"
-   ]
+    "regal"
+   ],
+   "ancien": "https://damienrsl.github.io/cours-mocassins/"
   },
   {
    "id": "couleurs",
