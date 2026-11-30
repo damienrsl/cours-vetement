@@ -320,17 +320,34 @@
   },
   {
    "id": "rotation",
-   "titre": "3 paires, toute l'année ?",
-   "phrase": "Un mocassin, une derby, une boots : le crash-test d'une rotation de chaussures classiques.",
+   "titre": "Un soulier, ça se repose",
+   "phrase": "Tenir une rotation de trois paires pendant des années : constructions, cuirs, semelles, entretien, ressemelage, marques et prix en € et au Japon.",
    "familles": [
     "pieces",
     "achat"
    ],
    "format": "Guide",
-   "duree": 5,
-   "url": "https://damienrsl.github.io/rotation-classique/",
-   "date": "2026-11-11",
-   "mot": "3 paires"
+   "duree": 55,
+   "url": "https://damienrsl.github.io/cours-chaussures-classiques/",
+   "date": "2026-11-30",
+   "mot": "3 paires",
+   "ancien": "https://damienrsl.github.io/rotation-classique/",
+   "mots_cles": [
+    "chaussures",
+    "rotation",
+    "goodyear",
+    "blake",
+    "cordovan",
+    "embauchoirs",
+    "cirage",
+    "ressemelage",
+    "mocassin",
+    "derby",
+    "richelieu",
+    "weston",
+    "crockett"
+   ],
+   "img": "img/rotation.jpg"
   },
   {
    "id": "mocassins-hiver",
