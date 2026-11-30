@@ -14,6 +14,7 @@ def duree_txt(m):
     return f"{m} min" if m < 60 else (f"{m//60} h {m%60:02d}" if m % 60 else f"{m//60} h")
 
 def neuf(c):
+    if sum(1 for x in D["cours"] if (AUJ - datetime.date.fromisoformat(x["date"])).days <= 7) > 4: return False
     try: return (AUJ - datetime.date.fromisoformat(c["date"])).days <= 7
     except Exception: return False
 
@@ -51,15 +52,15 @@ o = [f'''<header class="hub-tete">
 <span class="etiquette">Mes cours · vêtement</span>
 <h1>{E(D["titre"])}</h1>
 <p class="chapo">{E(D["chapo"])}</p>
-<div class="compte"><div><b>{len(vrais)}</b><span>cours</span></div><div><b>{duree_txt(total)}</b><span>de lecture et de jeu</span></div><div><b>{len(F)-1}</b><span>thèmes</span></div></div>
+<div class="compte"><div><b>{len(vrais)}</b><span>cours</span></div><div><b>{duree_txt(total)}</b><span>de lecture et de jeu</span></div><div><b>{len(F)}</b><span>rayons</span></div></div>
 </header>''']
 o.append('<div class="hub-une"><span class="etiquette tete-et">À la une</span><div class="une-grille">' + "".join(carte(c, True) for c in une[:2]) + "</div>" + parcours_html() + "</div>")
-o.append('<div class="outils" id="outils"><input id="q" type="search" placeholder="Cherche un cours, une marque, une matière" aria-label="Chercher un cours" autocomplete="off">'
+o.append('<div class="outils" id="outils"><input id="q" type="search" placeholder="Cherche : champion, duvet, goodyear…" aria-label="Chercher un cours" autocomplete="off">'
          '<div class="filtres" id="filtres"><button type="button" class="on" data-f="">Tout</button>'
          + "".join(f'<button type="button" data-f="{k}">{E(v)}</button>' for k, v in F.items()) + "</div></div>")
 o.append('<div id="resultats" class="etagere" hidden><div class="et-tete"><span class="etiquette" id="res-titre"></span></div><div class="grille-c" id="res-grille"></div><p class="vide" id="vide" hidden>Aucun cours ne parle encore de ça. Demande-le à Claude : « fais-moi un cours sur … ».</p></div>')
 for k, v in F.items():
-    cs = [c for c in cours if k in c["familles"]]
+    cs = [c for c in cours if c["familles"][0] == k]
     if not cs: continue
     o.append(f'<div class="etagere" data-et="{k}"><div class="et-tete"><span class="etiquette">{E(v)} · {len(cs)}</span></div><div class="grille-c">' + "".join(carte(c) for c in cs) + "</div></div>")
 arch = []
@@ -135,10 +136,11 @@ une=document.querySelector('.hub-une'),f='';
 var tous={};document.querySelectorAll('[data-et] .cc').forEach(function(a){if(!tous[a.dataset.id])tous[a.dataset.id]=a});
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 function maj(){var t=norm(q.value.trim());
- if(!t){res.hidden=true;une.hidden=!!f;ets.forEach(function(e){e.hidden=!!f&&e.dataset.et!==f});return}
+ if(!t&&!f){res.hidden=true;une.hidden=false;ets.forEach(function(e){e.hidden=false});return}
  une.hidden=true;ets.forEach(function(e){e.hidden=true});res.hidden=false;rg.innerHTML='';var n=0;
  Object.keys(tous).forEach(function(id){var a=tous[id];if((!f||a.dataset.f.split(' ').indexOf(f)>=0)&&norm(a.dataset.k).indexOf(t)>=0){rg.appendChild(a.cloneNode(true));n++}});
- rt.textContent=n+(n>1?' cours':' cours')+' pour « '+q.value.trim()+' »';vide.hidden=n>0}
+ var fn=fs.filter(function(b){return b.dataset.f===f})[0];
+ rt.textContent=n+' cours'+(t?' pour « '+q.value.trim()+' »':'')+(f&&fn?' · '+fn.textContent:'');vide.hidden=n>0}
 q.addEventListener('input',maj);
 fs.forEach(function(b){b.onclick=function(){fs.forEach(function(x){x.classList.toggle('on',x===b)});f=b.dataset.f;maj();
  var o=document.getElementById('outils');if(window.scrollY>o.offsetTop)window.scrollTo({top:o.offsetTop,behavior:'auto'})}});
