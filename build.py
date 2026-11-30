@@ -32,18 +32,28 @@ def carte(c, grand=False):
             f'{tuile(c)}<div class="cc-txt"><span class="etiquette">{meta_html}</span><h3>{E(c["titre"])}</h3><p>{E(c["phrase"])}</p>'
             + ('<span class="cc-ouvrir">Ouvrir le cours</span>' if grand else "") + '</div></a>')
 
+def parcours_html():
+    cards = []
+    for p in D.get("parcours", []):
+        steps = [byid[i] for i in p["etapes"] if i in byid]
+        li = "".join(f'<li><a href="{E(c["url"])}" target="_blank" rel="noopener"><b>{n}</b><span>{E(c["titre"])}</span><em>{duree_txt(c["duree"])}</em></a></li>' for n, c in enumerate(steps, 1))
+        cards.append(f'<div class="pc"><span class="etiquette">{len(steps)} cours · {duree_txt(sum(c["duree"] for c in steps))}</span><h3>{E(p["titre"])}</h3><p>{E(p["phrase"])}</p><ol>{li}</ol></div>')
+    return ('<span class="etiquette tete-et">Par où commencer ? Quatre parcours</span><div class="pc-grille">' + "".join(cards) + "</div>") if cards else ""
+
 F = {f["id"]: f["nom"] for f in D["familles"]}
 cours = sorted(D["cours"], key=lambda c: c["date"], reverse=True)
 une = [c for c in cours if c.get("une")] or cours[:2]
-total = sum(c["duree"] for c in cours)
+vrais = [c for c in cours if "outils" not in c["familles"]]
+total = sum(c["duree"] for c in vrais)
+byid = {c["id"]: c for c in D["cours"]}
 
 o = [f'''<header class="hub-tete">
 <span class="etiquette">Mes cours · vêtement</span>
 <h1>{E(D["titre"])}</h1>
 <p class="chapo">{E(D["chapo"])}</p>
-<div class="compte"><div><b>{len(cours)}</b><span>cours</span></div><div><b>{duree_txt(total)}</b><span>de lecture et de jeu</span></div><div><b>{len(F)}</b><span>familles</span></div></div>
+<div class="compte"><div><b>{len(vrais)}</b><span>cours</span></div><div><b>{duree_txt(total)}</b><span>de lecture et de jeu</span></div><div><b>{len(F)-1}</b><span>thèmes</span></div></div>
 </header>''']
-o.append('<div class="hub-une"><span class="etiquette tete-et">À la une</span><div class="une-grille">' + "".join(carte(c, True) for c in une[:2]) + "</div></div>")
+o.append('<div class="hub-une"><span class="etiquette tete-et">À la une</span><div class="une-grille">' + "".join(carte(c, True) for c in une[:2]) + "</div>" + parcours_html() + "</div>")
 o.append('<div class="outils" id="outils"><input id="q" type="search" placeholder="Cherche un cours, une marque, une matière" aria-label="Chercher un cours" autocomplete="off">'
          '<div class="filtres" id="filtres"><button type="button" class="on" data-f="">Tout</button>'
          + "".join(f'<button type="button" data-f="{k}">{E(v)}</button>' for k, v in F.items()) + "</div></div>")
@@ -52,6 +62,11 @@ for k, v in F.items():
     cs = [c for c in cours if k in c["familles"]]
     if not cs: continue
     o.append(f'<div class="etagere" data-et="{k}"><div class="et-tete"><span class="etiquette">{E(v)} · {len(cs)}</span></div><div class="grille-c">' + "".join(carte(c) for c in cs) + "</div></div>")
+arch = []
+for c in D["cours"]:
+    for u in ([c["ancien"]] if c.get("ancien") else []) + c.get("anciens", []):
+        arch.append(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(c["titre"])} (v1)</a>')
+if arch: o.append('<div class="archives"><span class="etiquette">Premières versions</span><p>Les anciens Labs et dossiers restent consultables (les liens Claude s\'ouvrent dans ton compte) : ' + " · ".join(arch) + "</p></div>")
 o.append('<p class="credits">Photos des vignettes : images des cours, Wikimedia Commons. ' + E(" · ".join(D.get("credits", []))) + f'<br>Mis à jour le {AUJ.strftime("%d/%m/%Y")}. Les cours marqués Claude s\'ouvrent dans ton compte Claude.</p>')
 
 CSS = r"""
@@ -97,6 +112,20 @@ CSS = r"""
 .cc-grand p{font-size:17px}
 .cc-ouvrir{display:inline-block;margin-top:16px;background:var(--accent-plein);color:#fff;font:600 16px var(--police);padding:11px 20px;border-radius:var(--r-pilule)}
 .vide{color:var(--texte-2);font-size:17px}
+.pc-grille{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:760px){.pc-grille{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1180px){.pc-grille{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc{background:var(--surf);border:1px solid var(--bord);border-radius:var(--r-l);padding:18px 20px 14px}
+.pc h3{font-size:21px;line-height:1.2;margin:8px 0 6px;letter-spacing:-.01em}
+.pc p{font-size:16px;line-height:1.5;color:var(--texte-2);margin:0 0 10px}
+.pc ol{list-style:none;margin:0;padding:0}
+.pc li a{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid var(--bord);color:var(--texte);text-decoration:none;font-size:16px;line-height:1.3}
+.pc li a:hover span{text-decoration:underline}
+.pc li b{flex:0 0 auto;font:600 14px var(--police-mono);color:var(--accent-texte)}
+.pc li span{flex:1 1 auto}
+.pc li em{flex:0 0 auto;font:600 13px var(--police-mono);color:var(--texte-3);font-style:normal}
+.archives{margin-top:44px;font-size:15px;line-height:1.7;color:var(--texte-2)}
+.archives a{color:var(--accent-texte)}
 .credits{margin-top:60px;font-size:14px;line-height:1.6;color:var(--texte-3)}
 """
 JS = r"""<script>(function(){
@@ -134,4 +163,4 @@ corps = f'''<!doctype html>
 (ICI / "corps.html").write_text(corps)
 r = subprocess.run([sys.executable, str(FAB), str(ICI / "corps.html"), str(ICI / "index.html")], capture_output=True, text=True)
 print(r.stdout.strip() or r.stderr[-400:])
-print(len(cours), "cours,", duree_txt(total))
+print(len(vrais), "cours,", duree_txt(total), "+", len(cours)-len(vrais), "fiches")

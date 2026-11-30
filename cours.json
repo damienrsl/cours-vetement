@@ -3,36 +3,32 @@
  "chapo": "Tous tes cours sur le vêtement au même endroit : d'où vient chaque pièce, comment elle est faite, qui la fabrique et ce qu'elle vaut vraiment.",
  "familles": [
   {
-   "id": "chaussures",
-   "nom": "Chaussures"
+   "id": "matieres",
+   "nom": "Matières et fabrication"
   },
   {
-   "id": "vestes",
-   "nom": "Vestes et outdoor"
+   "id": "pieces",
+   "nom": "Les pièces"
   },
   {
    "id": "marques",
-   "nom": "Marques"
-  },
-  {
-   "id": "tendances",
-   "nom": "Histoire et tendances"
-  },
-  {
-   "id": "matieres",
-   "nom": "Matières et fabrication"
+   "nom": "Marques et histoire"
   },
   {
    "id": "hiver",
    "nom": "Garde-robe d'hiver"
   },
   {
-   "id": "achat",
-   "nom": "Guides d'achat"
+   "id": "style",
+   "nom": "Style, couleur et tendances"
   },
   {
-   "id": "style",
-   "nom": "Style et couleur"
+   "id": "achat",
+   "nom": "Acheter malin"
+  },
+  {
+   "id": "outils",
+   "nom": "Fiches de tournage"
   }
  ],
  "cours": [
@@ -42,6 +38,7 @@
    "phrase": "Pourquoi le Reverse Weave de Champion est coupé à 90° (et si c'est lui qui le rend épais), puis comment Champion est passé de la Dream Team à une marque de licences.",
    "familles": [
     "matieres",
+    "pieces",
     "marques"
    ],
    "format": "Cours",
@@ -49,7 +46,6 @@
    "url": "https://damienrsl.github.io/cours-hoodies/",
    "img": "img/hoodies.jpg",
    "date": "2026-11-30",
-   "une": true,
    "mots_cles": [
     "hoodie",
     "crewneck",
@@ -62,14 +58,15 @@
     "grammage",
     "loopwheel",
     "french terry"
-   ]
+   ],
+   "une": true
   },
   {
    "id": "veste",
    "titre": "Une veste se lit en cinq secondes",
    "phrase": "Bomber, Harrington, M-65, caban, trench, coque Gore-Tex : d'où vient chaque veste, quels détails la définissent, sa matière, son prix et comment la distinguer d'une copie.",
    "familles": [
-    "vestes"
+    "pieces"
    ],
    "format": "Lab",
    "duree": 40,
@@ -95,12 +92,12 @@
    "titre": "Ta doudoune ne chauffe pas",
    "phrase": "Duvet, synthétique ou laine : pourquoi une doudoune coûte 50 € ou 500 €, comment lire l'étiquette (pouvoir gonflant, deniers, RDS) et ce qui tient vraiment chaud.",
    "familles": [
-    "vestes",
+    "pieces",
     "matieres",
     "hiver"
    ],
    "format": "Lab",
-   "duree": 50,
+   "duree": 55,
    "url": "https://damienrsl.github.io/cours-doudounes/",
    "img": "img/doudounes.jpg",
    "date": "2026-11-30",
@@ -153,7 +150,8 @@
    "titre": "Lis ton vêtement",
    "phrase": "Retourne-le. Surjet, point d'arrêt, YKK, discharge : les mots pour briefer une usine et reconnaître un vêtement bien fait.",
    "familles": [
-    "matieres"
+    "matieres",
+    "achat"
    ],
    "format": "Lab",
    "duree": 45,
@@ -182,10 +180,11 @@
    "phrase": "Mérinos, shetland, cachemire, mohair : lire la fibre, la maille et la jauge d'un pull d'hiver, ses défauts, son entretien et son vrai prix.",
    "familles": [
     "matieres",
+    "pieces",
     "hiver"
    ],
    "format": "Lab",
-   "duree": 50,
+   "duree": 55,
    "url": "https://damienrsl.github.io/cours-pulls/",
    "img": "img/pulls.jpg",
    "date": "2026-11-30",
@@ -214,7 +213,7 @@
     "hiver"
    ],
    "format": "Dossier",
-   "duree": 55,
+   "duree": 40,
    "url": "https://damienrsl.github.io/cours-heattech/",
    "date": "2026-11-30",
    "mot": "Heattech",
@@ -243,7 +242,7 @@
     "achat"
    ],
    "format": "Cours",
-   "duree": 55,
+   "duree": 65,
    "url": "https://damienrsl.github.io/cours-garderobe/",
    "img": "img/garderobe.jpg",
    "date": "2026-11-30",
@@ -259,7 +258,8 @@
     "bonnet",
     "tenues",
     "budget"
-   ]
+   ],
+   "une": true
   },
   {
    "id": "cours-hiver",
@@ -269,7 +269,7 @@
     "hiver"
    ],
    "format": "Dossier",
-   "duree": 55,
+   "duree": 45,
    "url": "https://damienrsl.github.io/cours-serie-hiver/",
    "date": "2026-11-30",
    "mot": "Série hiver",
@@ -295,7 +295,8 @@
    "titre": "Carhartt WIP : quelle coupe ?",
    "phrase": "Les coupes de pantalons Carhartt WIP décodées, pour choisir la bonne.",
    "familles": [
-    "marques"
+    "marques",
+    "pieces"
    ],
    "format": "Guide",
    "duree": 5,
@@ -308,7 +309,8 @@
    "titre": "3 paires, toute l'année ?",
    "phrase": "Un mocassin, une derby, une boots : le crash-test d'une rotation de chaussures classiques.",
    "familles": [
-    "chaussures"
+    "pieces",
+    "achat"
    ],
    "format": "Guide",
    "duree": 5,
@@ -321,10 +323,10 @@
    "titre": "Mocassins à semelle gomme",
    "phrase": "32 paires pour l'hiver, de 30 à 300 €, classées du moins cher au plus cher.",
    "familles": [
-    "chaussures",
+    "outils",
     "achat"
    ],
-   "format": "Sélection",
+   "format": "Fiche",
    "duree": 5,
    "url": "https://damienrsl.github.io/mocassins-hiver/",
    "date": "2026-11-10",
@@ -348,9 +350,10 @@
    "titre": "Black Friday, les 10 boutiques",
    "phrase": "Les boutiques où la remise est vraie, avec les 7 critères et les pièges.",
    "familles": [
+    "outils",
     "achat"
    ],
-   "format": "Guide",
+   "format": "Fiche",
    "duree": 10,
    "url": "https://damienrsl.github.io/bf-top10/",
    "date": "2026-11-27",
@@ -361,10 +364,10 @@
    "titre": "Les revendeurs à connaître",
    "phrase": "Les revendeurs européens : leur pays, leur histoire, ce qu'ils vendent.",
    "familles": [
-    "achat",
+    "outils",
     "marques"
    ],
-   "format": "Guide",
+   "format": "Fiche",
    "duree": 10,
    "url": "https://damienrsl.github.io/bf-revendeurs/",
    "date": "2026-11-27",
@@ -375,8 +378,8 @@
    "titre": "Arc'teryx, l'oiseau qui vaut de l'or",
    "phrase": "Gore-Tex, gamme, propriétaires, prix France contre Japon, revente, contrefaçons : toute la marque en 177 cartes.",
    "familles": [
-    "vestes",
-    "marques"
+    "marques",
+    "pieces"
    ],
    "format": "Stories",
    "duree": 35,
@@ -393,15 +396,14 @@
     "amer sports",
     "japon",
     "détaxe"
-   ],
-   "une": true
+   ]
   },
   {
    "id": "mocassins",
    "titre": "Le mocassin, 1 500 ans sans lacets",
    "phrase": "Des Amérindiens à Aurland, de Bass à Gucci et Weston : l'histoire, la fabrication, les marques et les prix de 40 à 1 500 €.",
    "familles": [
-    "chaussures",
+    "pieces",
     "marques"
    ],
    "format": "Récit",
@@ -409,7 +411,6 @@
    "url": "https://damienrsl.github.io/cours-mocassins/",
    "img": "img/mocassins.jpg",
    "date": "2026-11-29",
-   "une": true,
    "mots_cles": [
     "loafer",
     "penny",
@@ -463,7 +464,6 @@
    "titre": "Tout revient, jamais pareil",
    "phrase": "25 ans de mode de rue, de 2000 à fin 2026 : ce qu'on a jeté, ce qui est revenu, et les 8 mouvements qui arrivent.",
    "familles": [
-    "tendances",
     "style"
    ],
    "format": "Cours",
@@ -501,5 +501,52 @@
   "Mocassins : Wikipedia-ce, CC0",
   "Couleurs : Jason Hollinger, CC BY 2.0",
   "Mode 2000-2026 : AKX_, CC BY 2.0"
+ ],
+ "parcours": [
+  {
+   "id": "lire",
+   "titre": "Lire un vêtement",
+   "phrase": "La matière, la fabrication, un exemple complet, puis la méthode pour juger un prix.",
+   "etapes": [
+    "coton",
+    "hoodies",
+    "confection",
+    "guide-achat"
+   ]
+  },
+  {
+   "id": "hiver",
+   "titre": "S'équiper pour l'hiver",
+   "phrase": "Les couches, les pièces, ce qui chauffe vraiment et ce que ça coûte.",
+   "etapes": [
+    "garderobe",
+    "cours-hiver",
+    "doudounes",
+    "heattech",
+    "pulls"
+   ]
+  },
+  {
+   "id": "vestes",
+   "titre": "Vestes et marques",
+   "phrase": "Reconnaître une veste, puis deux marques qui ont fait la leur.",
+   "etapes": [
+    "veste",
+    "doudounes",
+    "arcteryx",
+    "carhartt"
+   ]
+  },
+  {
+   "id": "style",
+   "titre": "Style et chaussures",
+   "phrase": "La couleur, les cycles de mode, le mocassin et la rotation de paires.",
+   "etapes": [
+    "couleurs",
+    "mode-2000-2026",
+    "mocassins",
+    "rotation"
+   ]
+  }
  ]
 }
