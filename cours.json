@@ -23,6 +23,10 @@
    "nom": "Style, couleur et tendances"
   },
   {
+   "id": "regard",
+   "nom": "Regard et design"
+  },
+  {
    "id": "achat",
    "nom": "Acheter malin"
   },
@@ -32,6 +36,43 @@
   }
  ],
  "cours": [
+  {
+   "id": "design",
+   "titre": "Les mots du design",
+   "phrase": "Vélo, sneaker, montre, immeuble, tableau : les mots pour dire ce que tu vois, nommer une époque ou un mouvement, et remplacer « c'est beau » par une phrase que l'autre comprend.",
+   "url": "https://damienrsl.github.io/cours-design/",
+   "duree": 45,
+   "format": "Cours",
+   "familles": [
+    "regard",
+    "style"
+   ],
+   "mots_cles": [
+    "design",
+    "esthétique",
+    "vocabulaire",
+    "bauhaus",
+    "art déco",
+    "art nouveau",
+    "brutalisme",
+    "memphis",
+    "wabi-sabi",
+    "genta",
+    "royal oak",
+    "g-shock",
+    "air max",
+    "vélo",
+    "fixie",
+    "architecture",
+    "peinture",
+    "minimaliste",
+    "vintage",
+    "rétro"
+   ],
+   "une": true,
+   "date": "2026-12-02",
+   "img": "img/design.jpg"
+  },
   {
    "id": "hoodies",
    "titre": "Le hoodie à contre-fil",
@@ -580,8 +621,9 @@
   {
    "id": "style",
    "titre": "Style et chaussures",
-   "phrase": "La couleur, les cycles de mode, le mocassin et la rotation de paires.",
+   "phrase": "Les mots du design, la couleur, les cycles de mode, le mocassin et la rotation de paires.",
    "etapes": [
+    "design",
     "couleurs",
     "mode-2000-2026",
     "mocassins",
