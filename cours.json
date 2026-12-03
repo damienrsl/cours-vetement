@@ -37,6 +37,37 @@
  ],
  "cours": [
   {
+   "id": "trois-paires",
+   "titre": "Boots, mocassin, derby",
+   "phrase": "Les trois paires classiques : ce qu'il faut savoir sur chacune, comment juger une chaussure en quatre points, et les références précises avec leurs prix du 3 décembre 2026.",
+   "url": "https://damienrsl.github.io/cours-trois-paires/",
+   "format": "Cours",
+   "duree": 20,
+   "familles": [
+    "pieces",
+    "achat"
+   ],
+   "mots_cles": [
+    "chaussures",
+    "boots",
+    "work boot",
+    "hiking",
+    "mocassin",
+    "derby",
+    "red wing",
+    "paraboot",
+    "weston",
+    "dr martens",
+    "kleman",
+    "danner",
+    "regal",
+    "goodyear"
+   ],
+   "une": true,
+   "date": "2026-12-03",
+   "img": "img/trois-paires.jpg"
+  },
+  {
    "id": "sneakers-pluie",
    "titre": "Il pleut, il veut une paire",
    "phrase": "Pourquoi l'eau entre dans une sneaker, comment imperméabiliser ta paire pour 12 €, et quoi chercher si tu dois en acheter une. Version courte.",
