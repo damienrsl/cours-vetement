@@ -37,6 +37,31 @@
  ],
  "cours": [
   {
+   "id": "sneakers-pluie",
+   "titre": "Il pleut, il veut une paire",
+   "phrase": "Pourquoi l'eau entre dans une sneaker, comment imperméabiliser ta paire pour 12 €, et quoi chercher si tu dois en acheter une. Version courte.",
+   "url": "https://damienrsl.github.io/sneakers-pluie-30/",
+   "format": "Cours",
+   "duree": 20,
+   "familles": [
+    "pieces",
+    "hiver",
+    "achat"
+   ],
+   "mots_cles": [
+    "sneakers",
+    "pluie",
+    "hiver",
+    "imperméabiliser",
+    "spray",
+    "gore-tex",
+    "membrane",
+    "semelle"
+   ],
+   "date": "2026-12-03",
+   "img": "img/sneakers-pluie.jpg"
+  },
+  {
    "id": "design",
    "titre": "Les mots du design",
    "phrase": "Vélo, sneaker, montre, immeuble, tableau : les mots pour dire ce que tu vois, nommer une époque ou un mouvement, et remplacer « c'est beau » par une phrase que l'autre comprend.",
