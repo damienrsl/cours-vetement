@@ -74,6 +74,44 @@
    "img": "img/trois-paires.jpg"
   },
   {
+   "id": "chaussettes",
+   "titre": "La couleur se joue à la cheville",
+   "phrase": "Pourquoi une chaussette de couleur marche ou rate : trois réglages, deux lois de la perception, les accords à essayer pantalon par pantalon, et les marques avec leurs prix au Japon et en France.",
+   "url": "https://damienrsl.github.io/cours-chaussettes/",
+   "format": "Cours",
+   "duree": 15,
+   "familles": [
+    "style",
+    "achat"
+   ],
+   "mots_cles": [
+    "chaussettes",
+    "couleur",
+    "couleurs",
+    "valeur",
+    "saturation",
+    "teinte",
+    "accords",
+    "contraste",
+    "chevreul",
+    "munsell",
+    "itten",
+    "bordeaux",
+    "écru",
+    "blanc",
+    "uniqlo",
+    "tabio",
+    "rototo",
+    "archiduchesse",
+    "gammarelli",
+    "colorful standard",
+    "fil d'écosse",
+    "mocassin"
+   ],
+   "date": "2026-12-03",
+   "img": "img/chaussettes.jpg"
+  },
+  {
    "id": "sneakers-pluie",
    "titre": "Il pleut, il veut une paire",
    "phrase": "Pourquoi l'eau entre dans une sneaker, comment imperméabiliser ta paire pour 12 €, et quoi chercher si tu dois en acheter une. Version courte.",
@@ -643,7 +681,8 @@
   "Arc'teryx : Megaurab09, CC BY-SA 4.0",
   "Mocassins : Wikipedia-ce, CC0",
   "Couleurs : Jason Hollinger, CC BY 2.0",
-  "Mode 2000-2026 : AKX_, CC BY 2.0"
+  "Mode 2000-2026 : AKX_, CC BY 2.0",
+  "Chaussettes : Peterdownunder, CC BY-SA 4.0"
  ],
  "parcours": [
   {
@@ -683,10 +722,11 @@
   {
    "id": "style",
    "titre": "Style et chaussures",
-   "phrase": "Les mots du design, la couleur, les cycles de mode, le mocassin et la rotation de paires.",
+   "phrase": "Les mots du design, la couleur jusqu'aux chaussettes, les cycles de mode, le mocassin et la rotation de paires.",
    "etapes": [
     "design",
     "couleurs",
+    "chaussettes",
     "mode-2000-2026",
     "mocassins",
     "rotation"
