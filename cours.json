@@ -42,7 +42,7 @@
    "phrase": "Les trois paires classiques : ce qu'il faut savoir sur chacune, comment juger une chaussure en quatre points, et les références précises avec leurs prix du 3 décembre 2026.",
    "url": "https://damienrsl.github.io/cours-trois-paires/",
    "format": "Cours",
-   "duree": 20,
+   "duree": 25,
    "familles": [
     "pieces",
     "achat"
@@ -61,7 +61,13 @@
     "kleman",
     "danner",
     "regal",
-    "goodyear"
+    "goodyear",
+    "timberland",
+    "diemme",
+    "duck boot",
+    "l.l.bean",
+    "flower instincts",
+    "avoriaz"
    ],
    "une": true,
    "date": "2026-12-03",
