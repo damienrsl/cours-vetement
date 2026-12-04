@@ -37,6 +37,33 @@
  ],
  "cours": [
   {
+   "id": "saucony",
+   "titre": "Tout sur Saucony, de Kutztown à la Ride 1",
+   "phrase": "De la fabrique de 1898 à la ProGrid Ride 1 de 2026 : l'histoire, les modèles, les collabs, la culture sneaker, et ce qui est vérifié ou non, pour parler devant des passionnés.",
+   "url": "https://damienrsl.github.io/cours-saucony/",
+   "duree": 45,
+   "format": "Cours",
+   "familles": [
+    "marques"
+   ],
+   "mots_cles": [
+    "saucony",
+    "ride",
+    "ride 1",
+    "progrid",
+    "jazz",
+    "shadow",
+    "grid",
+    "originals",
+    "collab",
+    "sneakers",
+    "running",
+    "talk"
+   ],
+   "date": "2026-12-04",
+   "img": "img/saucony.jpg"
+  },
+  {
    "id": "prise-de-parole",
    "titre": "Le trac se voit moins que tu ne le crois",
    "phrase": "Se préparer en treize jours pour un talk à deux : ce que disent les études sur le trac, réviser en se testant, l'art de la relance, les questions du public, trois mythes à oublier.",
