@@ -27,6 +27,10 @@
    "nom": "Regard et design"
   },
   {
+   "id": "velo",
+   "nom": "Vélo"
+  },
+  {
    "id": "achat",
    "nom": "Acheter malin"
   },
@@ -36,6 +40,25 @@
   }
  ],
  "cours": [
+  {
+   "id": "velo-ville",
+   "titre": "Rouler à vélo à Paris",
+   "phrase": "Les règles qui comptent, les pièces, le code de la route, où te placer, l'antivol et l'entretien.",
+   "url": "https://damienrsl.github.io/cours-velo-ville/",
+   "duree": 25,
+   "format": "Cours",
+   "familles": [
+    "velo"
+   ],
+   "mots_cles": [
+    "vélo",
+    "fixie",
+    "paris",
+    "code de la route"
+   ],
+   "date": "2026-12-04",
+   "img": "img/velo-ville.jpg"
+  },
   {
    "id": "controle-saucony",
    "titre": "Le contrôle Saucony",
