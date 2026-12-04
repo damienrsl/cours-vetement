@@ -41,6 +41,26 @@
  ],
  "cours": [
   {
+   "id": "velo-montage",
+   "titre": "Monter son vélo : fixie, single, 2 vitesses",
+   "phrase": "Composer un vélo dont les pièces vont ensemble, et où le faire monter à Paris.",
+   "url": "https://damienrsl.github.io/cours-velo-montage/",
+   "duree": 25,
+   "format": "Cours",
+   "familles": [
+    "velo"
+   ],
+   "mots_cles": [
+    "vélo",
+    "fixie",
+    "single speed",
+    "montage"
+   ],
+   "une": true,
+   "date": "2026-12-04",
+   "img": "img/velo-montage.jpg"
+  },
+  {
    "id": "velo-ville",
    "titre": "Rouler à vélo à Paris",
    "phrase": "Les règles qui comptent, les pièces, le code de la route, où te placer, l'antivol et l'entretien.",
