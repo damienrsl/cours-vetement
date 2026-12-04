@@ -37,6 +37,28 @@
  ],
  "cours": [
   {
+   "id": "controle-saucony",
+   "titre": "Le contrôle Saucony",
+   "phrase": "156 questions difficiles et 25 questions du public à travailler à voix haute, avec une note sur 20 et tes erreurs qui reviennent en premier, avant le talk du 17 décembre.",
+   "url": "https://damienrsl.github.io/controle-saucony/",
+   "duree": 15,
+   "format": "Cours",
+   "familles": [
+    "outils"
+   ],
+   "mots_cles": [
+    "saucony",
+    "contrôle",
+    "quiz",
+    "révision",
+    "talk",
+    "oral",
+    "ride 1"
+   ],
+   "date": "2026-12-04",
+   "img": "img/controle-saucony.jpg"
+  },
+  {
    "id": "saucony",
    "titre": "Tout sur Saucony, de Kutztown à la Ride 1",
    "phrase": "De la fabrique de 1898 à la ProGrid Ride 1 de 2026 : l'histoire, les modèles, les collabs, la culture sneaker, et ce qui est vérifié ou non, pour parler devant des passionnés.",
