@@ -37,6 +37,30 @@
  ],
  "cours": [
   {
+   "id": "prise-de-parole",
+   "titre": "Le trac se voit moins que tu ne le crois",
+   "phrase": "Se préparer en treize jours pour un talk à deux : ce que disent les études sur le trac, réviser en se testant, l'art de la relance, les questions du public, trois mythes à oublier.",
+   "url": "https://damienrsl.github.io/cours-prise-de-parole/",
+   "duree": 20,
+   "format": "Cours",
+   "familles": [
+    "outils"
+   ],
+   "mots_cles": [
+    "prise de parole",
+    "talk",
+    "trac",
+    "oral",
+    "public",
+    "saucony",
+    "conférence",
+    "animer",
+    "questions"
+   ],
+   "date": "2026-12-04",
+   "img": "img/prise-de-parole.jpg"
+  },
+  {
    "id": "trois-paires",
    "titre": "Boots, mocassin, derby",
    "phrase": "Les trois paires classiques : ce qu'il faut savoir sur chacune, comment juger une chaussure en quatre points, et les références précises avec leurs prix du 3 décembre 2026.",
