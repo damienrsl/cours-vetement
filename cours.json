@@ -41,6 +41,33 @@
  ],
  "cours": [
   {
+   "id": "polaire-deux-prix",
+   "titre": "La polaire, deux prix",
+   "phrase": "Ce qu'est une polaire, ce qui fait une bonne, comment deux polaires se comparent en main, et ce que la différence de prix achète, avec les prix France du 7 décembre.",
+   "url": "https://damienrsl.github.io/cours-polaire-deux-prix/",
+   "duree": 25,
+   "format": "Cours",
+   "familles": [
+    "pieces",
+    "hiver",
+    "achat"
+   ],
+   "mots_cles": [
+    "polaire",
+    "fleece",
+    "synchilla",
+    "patagonia",
+    "polartec",
+    "uniqlo",
+    "sherpa",
+    "grammage",
+    "boulochage",
+    "prix"
+   ],
+   "date": "2026-12-08",
+   "img": "img/polaire-deux-prix.jpg"
+  },
+  {
    "id": "timberland-euro-hiker",
    "titre": "Timberland Euro Hiker : la rando qui n'est pas la jaune",
    "phrase": "L'histoire de l'Euro Hiker (1988, 558 g contre 865 g pour la 6-Inch), ce que la différence achète, les alternatives de randonnée de ville avec prix, et les pièges.",
