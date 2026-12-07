@@ -41,6 +41,34 @@
  ],
  "cours": [
   {
+   "id": "timberland-euro-hiker",
+   "titre": "Timberland Euro Hiker : la rando qui n'est pas la jaune",
+   "phrase": "L'histoire de l'Euro Hiker (1988, 558 g contre 865 g pour la 6-Inch), ce que la différence achète, les alternatives de randonnée de ville avec prix, et les pièges.",
+   "url": "https://damienrsl.github.io/cours-timberland-euro-hiker/",
+   "duree": 20,
+   "format": "Cours",
+   "familles": [
+    "pieces",
+    "achat",
+    "marques"
+   ],
+   "mots_cles": [
+    "timberland",
+    "euro hiker",
+    "6-inch",
+    "randonnée",
+    "hip-hop",
+    "gang starr",
+    "danner",
+    "merrell",
+    "salomon",
+    "paraboot",
+    "vinted"
+   ],
+   "date": "2026-12-08",
+   "img": "img/timberland-euro-hiker.jpg"
+  },
+  {
    "id": "timberland-3eye",
    "titre": "Timberland 3-Eye Lug : la bateau sur semelle de botte",
    "phrase": "L'histoire de la 3-Eye Classic Lug (1978, les Paninari), ce qu'elle vaut face à Sebago, Sperry et Paraboot, les pièges, et les prix France du 7 décembre 2026.",
