@@ -41,6 +41,33 @@
  ],
  "cours": [
   {
+   "id": "timberland-3eye",
+   "titre": "Timberland 3-Eye Lug : la bateau sur semelle de botte",
+   "phrase": "L'histoire de la 3-Eye Classic Lug (1978, les Paninari), ce qu'elle vaut face à Sebago, Sperry et Paraboot, les pièges, et les prix France du 7 décembre 2026.",
+   "url": "https://damienrsl.github.io/cours-timberland-3eye/",
+   "duree": 20,
+   "format": "Cours",
+   "familles": [
+    "pieces",
+    "achat",
+    "marques"
+   ],
+   "mots_cles": [
+    "timberland",
+    "3-eye",
+    "lug",
+    "chaussure bateau",
+    "paninari",
+    "sebago",
+    "sperry",
+    "paraboot",
+    "vinted",
+    "semelle crantée"
+   ],
+   "date": "2026-12-08",
+   "img": "img/timberland-3eye.jpg"
+  },
+  {
    "id": "velo-montage",
    "titre": "Monter son vélo : fixie, single, 2 vitesses",
    "phrase": "Composer un vélo dont les pièces vont ensemble, et où le faire monter à Paris.",
