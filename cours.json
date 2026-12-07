@@ -41,6 +41,33 @@
  ],
  "cours": [
   {
+   "id": "heattech-court",
+   "titre": "Le Heattech à 14,90 €",
+   "phrase": "Ce que vaut le sous-vêtement d'Uniqlo : les trois niveaux, la vraie explication de la chaleur, ses limites, la comparaison avec le mérinos et les prix du 8 décembre.",
+   "url": "https://damienrsl.github.io/cours-heattech-court/",
+   "duree": 25,
+   "format": "Cours",
+   "familles": [
+    "hiver",
+    "matieres"
+   ],
+   "mots_cles": [
+    "heattech",
+    "uniqlo",
+    "ultra chaud",
+    "extra chaud",
+    "viscose",
+    "mérinos",
+    "icebreaker",
+    "decathlon",
+    "sous-vêtement",
+    "couche de base",
+    "toray"
+   ],
+   "date": "2026-12-08",
+   "img": "img/heattech-court.jpg"
+  },
+  {
    "id": "mocassins-hiver-court",
    "titre": "Tes mocassins en hiver",
    "phrase": "Pourquoi une semelle de cuir souffre sous la pluie et le sel, ce que changent la gomme, la Dainite et la commando, le cuir et l'entretien, avec les dix paires de ta sélection et leurs prix du 8 décembre.",
