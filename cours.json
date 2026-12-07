@@ -41,6 +41,33 @@
  ],
  "cours": [
   {
+   "id": "carhartt-detroit",
+   "titre": "La Detroit, deux prix",
+   "phrase": "L'histoire de la veste Detroit, ce que la différence entre Carhartt WIP et Carhartt travail achète, comment reconnaître les versions et les faux, les pièges de taille et les prix France du 7 décembre.",
+   "url": "https://damienrsl.github.io/cours-carhartt-detroit/",
+   "duree": 25,
+   "format": "Cours",
+   "familles": [
+    "pieces",
+    "marques",
+    "achat"
+   ],
+   "mots_cles": [
+    "carhartt",
+    "detroit",
+    "wip",
+    "j01",
+    "duck",
+    "dearborn",
+    "veste",
+    "workwear",
+    "faux",
+    "vinted"
+   ],
+   "date": "2026-12-08",
+   "img": "img/carhartt-detroit.jpg"
+  },
+  {
    "id": "polaire-deux-prix",
    "titre": "La polaire, deux prix",
    "phrase": "Ce qu'est une polaire, ce qui fait une bonne, comment deux polaires se comparent en main, et ce que la différence de prix achète, avec les prix France du 7 décembre.",
